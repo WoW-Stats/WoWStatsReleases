@@ -16,7 +16,7 @@
   <a href="https://discord.gg/gjvQKPWgEn">Discord</a>
 </p>
 
-![WoWStats recordings page](assets/recordings.jpg)
+![WoWStats recordings page](assets/recordings-page.jpg)
 
 WoWStats automatically tracks and records your arenas, battlegrounds and duels while you play. When the match ends, your video and stats are ready to review. There are no hotkeys to press and you don't need OBS.
 
